@@ -112,7 +112,7 @@ This repository includes:
 
 ---
 
-## 👥 Authors
+## Authors
 
 Daniel Faria  
 Francisco Porto
