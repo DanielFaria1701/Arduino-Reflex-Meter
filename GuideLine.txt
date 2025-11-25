@@ -1,0 +1,73 @@
+Manual de Instruções: Medidor de Reflexos (Grau de Alerta) para um Condutor- Versão 1.0
+
+1. Introdução
+
+Bem-vindo ao Medidor de Reflexos (Grau de Alerta) para um Condutor! Este sistema utiliza
+sensores e uma interface gráfica para monitorizar e aprimorar a tua atenção durante a 
+condução. Lê este manual cuidadosamente para entender como utilizar todas as
+funcionalidades oferecidas.
+
+2. Requisitos do Sistema
+
+Certifica-te de que atendes aos seguintes requisitos para o correto funcionamento do
+sistema:
+
+- Arduino Uno (ou compatível)
+- Sensor Ultrassónico HC-SR04
+- Ecrã TFT ILI9341
+- Buzzer
+- Potenciómetros (2 unidades)
+- Botões (3 unidades)
+- Jumpers e componentes elétricos básicos
+
+3. Montagem do Hardware
+
+Segue o esquema de ligação fornecido e certifica-te de conectar cada componente
+ao Arduino conforme especificado nas definições do código-fonte. Certifica-te de
+alimentar o sistema adequadamente.
+
+4. Instalação do Software
+
+Antes de carregar o código-fonte no Arduino, certifica-te de ter instaladas as 
+bibliotecas necessárias: Adafruit_ILI9341 e Adafruit_GFX. Podes encontrá-las no 
+gestor de bibliotecas da IDE do Arduino.
+
+5. Configuração Inicial
+
+1. Conecta o Arduino ao computador via USB.
+2. Abre o código-fonte no Arduino IDE.
+3. Seleciona a placa correta e a porta serial no menu "Ferramentas".
+4. Carrega o código no Arduino.
+
+6. Operação Básica
+
+- Ao ligar o sistema, o ecrã exibirá a mensagem "Programa desligado. Clica no botão 
+vermelho para ligar."
+- Pressiona o botão vermelho para ativar o programa.
+- Utiliza os potenciómetros para simular diferentes condições de condução 
+(velocidade e ângulo do volante).
+- O sistema emitirá alertas sonoros em determinadas condições de atenção.
+
+7. Modo de Treino de Atenção
+
+- Pressiona o botão amarelo para iniciar o modo de treino de atenção.
+- Durante o modo de treino, o sistema emitirá alertas aleatórios. Pressiona o botão
+verde assim que ouvires o alerta.
+- Os tempos de reação serão registados e exibidos no ecrã.
+
+8. Encerramento do Sistema
+
+- Para desligar o sistema, pressiona o botão vermelho.
+- O sistema voltará ao estado inicial, exibindo a mensagem de desligamento.
+
+9. Exibição dos Tempos de Reação
+
+- Pressiona o botão azul para visualizar os tempos de reação registados 
+durante o modo de treino.
+- Os tempos de reação serão exibidos no ecrã.
+
+10. Suporte Técnico
+
+Se encontrares problemas ou tiveres dúvidas, entra em contacto pelo e-mail:
+- uc2020214674@student.uc.pt
+- uc2020223782@student.uc.pt
